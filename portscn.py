@@ -57,7 +57,6 @@ def is_port_open(host, port):
 
 
 host = input("Enter the host: ")
-# Iterate over ports 1 - 1024
 if not is_host_up(host):
     print(f"{RED}[-] Host {host} is unreachable. Exiting...{RESET}")
 else:
